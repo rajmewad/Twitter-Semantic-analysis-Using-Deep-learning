@@ -1,7 +1,3 @@
-tensorflow
 streamlit
+tensorflow-cpu
 numpy
-pickle
-scikit-learn
-pandas
-tensorflow.keras
